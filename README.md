@@ -18,7 +18,7 @@ Wind-turbine telemetry analysis completed during Bright Network Internship Exper
 
 ## Running locally
 
-Place the original `telemetry_data.xlsx` in the repository root if not already present.
+The original `telemetry_data.xlsx` is included. Run the following commands from the repository root.
 
 ```sh
 python -m venv .venv
@@ -40,6 +40,8 @@ docker run --rm ieuk-telemetry
 
 AWS Kinesis for event ingestion, AWS Lambda for processing, and downstream dashboard, alerting and storage services. The CTO report discusses pub-sub, operational overhead and selective retention of failed turbine events. This is a design proposal, not a live AWS deployment.
 
-[Original project artefacts (Google Drive)](https://drive.google.com/drive/folders/1pQJw8Y08hUIQrGbJLPE38JpIRbjCiBKv) (access may require permission).
+![Proposed cloud architecture](docs/Proposed%20Cloud%20Architecture.png)
+
+[Read the original AeroGrid CTO report (PDF)](docs/AeroGrid%20CTO%20Report.pdf).
 
 Original project materials are from the IEUK exercise; repository documentation has been added for portfolio presentation.
